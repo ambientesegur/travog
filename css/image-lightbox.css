@@ -1,0 +1,32 @@
+.product-gallery__carousel {
+    cursor: grab !important;
+    user-select: none;
+}
+
+.product-gallery__carousel:active {
+    cursor: grabbing !important;
+}
+
+.product-gallery__carousel-item {
+    display: none;
+}
+
+.product-gallery__carousel-item.is-selected {
+    display: block;
+}
+
+.product-gallery__thumbnail {
+    cursor: pointer !important;
+    transition: all 0.3s ease;
+    opacity: 0.6;
+}
+
+.product-gallery__thumbnail:hover {
+    opacity: 0.9;
+    transform: scale(1.05);
+}
+
+.product-gallery__thumbnail.is-nav-selected {
+    opacity: 1;
+    box-shadow: 0 0 0 3px var(--accent-color, #000);
+}
